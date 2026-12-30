@@ -1,6 +1,8 @@
 # Cantoboard
 iOS 嘅智能廣東話鍵盤 Smart Cantonese Keyboard on iOS
 
+想試廣東話輸入，可以先打開 [Xcode 專案](Cantoboard.xcodeproj)，再用[測試 App](CantoboardTestApp) 試打同一個詞。記低輸入碼、候選字次序同實際輸出，方便追查[鍵盤擴充功能](CantoboardExtension)同[輸入框架](CantoboardFramework)之間嘅差異。另見[私隱政策](privacy-policy.md)。
+
 ## Demo
 TODO 加入圖片宣傳輸入法
 
